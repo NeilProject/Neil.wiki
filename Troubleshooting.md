@@ -8,3 +8,7 @@ This can mostly happen when you import entire bundles with the '#use' or 'Neil.U
 ## The Neil.DirExists() function always returns "false"
 
 By default this will happen, and that is for the same reason as the issue above. It would take features standard C does not provide, and Lua was set up to be compiled in standard C without the need of any 3rd party libraries. In order to prevent needless crashes I've set the default function to return "false" only... You will have to write your own API and attach that to Lua and Neil.
+
+## Issues with multi-line strings and comments
+
+Neil DOES support multi-line strings and comments. Multi-line strings are just the same as in Lua... Just use [[ to open them and ]] to close them. Multi-line comments work the same as in C, thus /* to open them and */ to close them. Using them is strongly discouraged unless you know what you are doing. The Neil lexer doesn't like these, and can mess things up for you. The trouble will most of all occur when debugging though. Line numbers tied to run-time errors will very likely come out faulty. This is not an issue planned to be addressed, at least not at the short term.
