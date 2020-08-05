@@ -40,3 +40,6 @@ On global variables or variables declared in the ground scope the performance wi
 
 All Neil does with those is checking if each #region is properly closed with #endregion and throw an error if that is not the case. #region is only meant for very sophisticated IDE programs which can open and collapse code, and use the regions as pinpoints to do so. The system a bit similar to the #region/#endregion system in C#. It's only meant to keep your code well-organized.
 
+## #pluaprefix
+
+Will prefix all plua variables. This can be a nice way to prevent any conflicts with Lua's own system variables. 
