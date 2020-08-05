@@ -21,3 +21,6 @@ Init
      COut("Hello World!\n")
 End
 ~~~
+
+
+Neil was named after the first man on the moon, this as a pun to the name of the host language "Lua" which means "moon" in Portuguese (and the language was also named after the moon).
