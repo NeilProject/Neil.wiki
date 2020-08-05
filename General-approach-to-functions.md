@@ -40,3 +40,20 @@ Now "Void" functions will just like in C not return any values (don't even try. 
        End
      End
 ~~~
+
+
+Now Neil DOES perform a type check on values returned... Meaning that Factorial MUST return a numberic value, and not only that, if the returned value does not appear to be an integer, it will be rounded automatically. Neil can by default only return one value, however if one lets the strongtyping go, multiple returns become possible. For that you can use "var" (which mean "variant", meaning any value of any type goes) or "plua"
+
+~~~
+   Var MultiReturn()
+      return "A small step for a man","but a giant leap for mankind"
+   End
+
+   Init
+      string a
+      string b
+      a,b = MultiReturn()
+      COut(a,"\n",b,"\b")
+   End
+~~~
+ 
