@@ -86,7 +86,7 @@ And lastly there's this method
 ~~~
     Void Hi(Infinity)
       For _,k in ipairs { Infinity }
-          PrintF("Hello %s!\n,k)
+          PrintF("Hello %s!\n",k)
       end
     end
 
