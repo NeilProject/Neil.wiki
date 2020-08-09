@@ -14,4 +14,4 @@ And this is for when a value is assigned to a numberic index in stead of a membe
 
 # __Length
 
-Will be used when the Lua length request is done. Like "Print(#MyObject)". Please note that this only works in Lua 5.2 or later. In any older version the result will always be 0, no matter if this method is present or not.
+Will be used when the Lua length request is done. Like "Print(#MyObject)". Please note that this only works in Lua 5.2 or later. In any older version the result will always be 0, no matter if this method is present or not. Neil does not give any parameters to __Length, and the result Lua should receive should just be returned as a value.
