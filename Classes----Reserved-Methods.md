@@ -10,3 +10,8 @@ This method is called when a called class or object gets a number for an index i
 And this is for when a value is assigned to a numberic index in stead of a member name. The function gets two paramters. The number of the index, and the actual value assigned.
 
 (NOTE! I know you'd like this to be possible with strings too, but this cannot be done due to the way Lua has been set up. Lua does not see the difference between Obj.Index and Obj["Index"], and since Neil needs these strings in order call the right members, properties and methods, we got a problem there).
+
+
+# __Length
+
+Will be used when the Lua length request is done. Like "Print(#MyObject)". Please note that this only works in Lua 5.2 or later. In any older version the result will always be 0, no matter if this method is present or not.
