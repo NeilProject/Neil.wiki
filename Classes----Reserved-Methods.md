@@ -1,0 +1,12 @@
+Some methods are reserved for special use in Neil. By default these methods are prefixed with two underscores. 
+For this reason I also recommend against using two underscores yourself, as your code may conflict with future versions of Neil.
+
+# __NumberIndex
+
+This method is called when a called class or object gets a number for an index in stead of a member name. The function can be of any type (except plua, and I recommend against "void") It is given one parameter which is the number of the index given. 
+
+# __NumberNewIndex
+
+And this is for when a value is assigned to a numberic index in stead of a member name. The function gets two paramters. The number of the index, and the actual value assigned.
+
+(NOTE! I know you'd like this to be possible with strings too, but this cannot be done due to the way Lua has been set up. Lua does not see the difference between Obj.Index and Obj["Index"], and since Neil needs these strings in order call the right members, properties and methods, we got a problem there).
