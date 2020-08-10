@@ -43,3 +43,7 @@ All Neil does with those is checking if each #region is properly closed with #en
 ## #pluaprefix
 
 Will prefix all plua variables. This can be a nice way to prevent any conflicts with Lua's own system variables. 
+
+## #pure
+
+Can be used to inline pure Lua code into your Neil scripts! Use with care! [Click here for more details](https://github.com/NeilProject/Neil/wiki/The-%23pure-directive)
