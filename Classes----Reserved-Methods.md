@@ -15,3 +15,9 @@ And this is for when a value is assigned to a numberic index in stead of a membe
 # __Length
 
 Will be used when the Lua length request is done. Like "Print(#MyObject)". Please note that this only works in Lua 5.2 or later. In any older version the result will always be 0, no matter if this method is present or not. Neil does not give any parameters to __Length, and the result Lua should receive should just be returned as a value.
+
+# __Inc
+Will be called when an object is used with ++. Please note that the variable used with ++ will be redefined, so never used "void" for this type. I recommend to declare the function as "var" and to always put in "return self" when it has to end, so you can be sure this will not turn the object variable back to nil.
+
+# __Dec
+Will be called when an object is used with --. Please note that the variable used with -- will be redefined, so never used "void" for this type. I recommend to declare the function as "var" and to always put in "return self" when it has to end, so you can be sure this will not turn the object variable back to nil.
