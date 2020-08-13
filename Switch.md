@@ -42,3 +42,6 @@ end
 Switch opens the switch scope (duh)... And then with case you can set the cases without a ":" at the end! Multiple cases is just possible by putting them in one case line, without any spaces or anything. A limitation is that only constant values can be used in cases, so that limits its use to numberic checks, boolean checks and string checks. Constant identifiers cannot be used for cases, macros can, so if you really need so use something like that, macros must do the job.
 
 As I hate having to place "break" at the end of every case line, and the cases in which you can safely leave it out (or even have to), the keyword "fallthrough" has been added. One important note though, fallthrough requires an underlying engine which uses Lua 5.2 or later. If the underlying engine uses any Lua version older than that, using "fallthrough" will cause an error. Neil is however able to handle switch scopes without fallthrough just fine on older Lua versions (as it will then use an alternate way of translating).
+
+
+Also note that all "case" and "default" blocks are scopes on their own. In other words, any locals declared within them will only live inside that mini scope. In case you need that, it's handy to know.
