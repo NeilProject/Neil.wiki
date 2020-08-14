@@ -50,4 +50,4 @@ Can be used to inline pure Lua code into your Neil scripts! Use with care! [Clic
 
 ## #if, #elseif/#elif, #else, #endif/#fi, #define, #undef
 
-See [Conditional Compiling](https://github.com/NeilProject/Neil/wiki/Condtional-compiling) for more information about these.
+See [Conditional Compiling](https://github.com/NeilProject/Neil/wiki/Conditional-compiling) for more information about these.
