@@ -47,3 +47,7 @@ Will prefix all plua variables. This can be a nice way to prevent any conflicts 
 ## #pure
 
 Can be used to inline pure Lua code into your Neil scripts! Use with care! [Click here for more details](https://github.com/NeilProject/Neil/wiki/The-%23pure-directive)
+
+## #if, #elseif/#elif, #else, #endif/#fi, #define, #undef
+
+See [Conditional Compiling](https://github.com/NeilProject/Neil/wiki/Condtional-compiling) for more information about these.
