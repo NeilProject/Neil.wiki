@@ -11,6 +11,11 @@ When this document was set up the variable contains three fiends. "Message" cont
 
 
 
+## The #nocatch directive
+
+When you put in #nocatch then try and catch will become disfunctional. In other words, the Try command will be ignored, as well as the entire scope defined in Catch (although compiler errors are still possible, as the ignoring is merely an execution thing). Using #nocatch can increase the performance of your script a little. You can turn "#nocatch" off by typing "#nocatch OFF" (any other value than OFF or FALSE will turn it on).
+WARNING! #nocatch takes no stock of the scope it's been defined in, and using it in the middle of a Try..Catch scope will definitely produce an error! So don't folks... just don't... I recommend to only use it on the top of your script anyway to prevent any confusion later!
+
 
 # Note
 
