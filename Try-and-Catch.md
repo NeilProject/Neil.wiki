@@ -9,6 +9,8 @@ When an error happens while in a "Try...Catch" scope, the system will execute wh
 
 When this document was set up the variable contains three fiends. "Message" containing the error message itself, "TraceBack" containing the traceback, and "Count" containing the number of how many exceptions have already been generated (that is when caught with Try...Catch, or with createing an Exception manually).... E.Count (assuming you used "E" as your exception variable) can also be written as #E if you have Lua 5.2 or later. 
 
+For advanced users there's also the "Info" member, which is an array of information gathered by Lua of all running function instances. I must note here, that in order to prevent infinite loops (or loops that can otherwise take very extremely long), this array never goes beyond level 1000 (some tests on this routine did create infinite loops somehow. Although those tests were run on internet playgrounds, as I am astounded by the many levels I saw without causing stack overflows, to be honest).
+
 
 
 ## The #nocatch directive
