@@ -5,6 +5,10 @@ These functions are all built into Neil and can be used by default. Please note 
 
 Can be used to iterate array based tables, just like ipairs. However unlike ipairs the index numbers are not returned. Only the values.
 
+# void COut(...)
+
+Outputs all parameters to the console screen.
+
 # string ExtractExt(string file)
 
 Returns the extension of a file
@@ -25,6 +29,18 @@ Returns a substring. Position starts with 1.
 
 Returns "true" if the string is prefixed with the desired prefix
 
+# void Print(...)
+
+Outputs on the regular output. Simiar to Lua's print.
+
+# void PrintF(string format,...)
+
+Prints a C-Formatted string (similar to how "printf" works in C).
+
+# string Replace(string str, string ori, string subst)
+
+Replaces substrings inside a string
+
 # string Right(string str, int size=1)
 
 Returns suffix of a string
@@ -37,9 +53,17 @@ Same as IPairs but in reversed order
 
 Can be used to iterate map based tables, just like pairs, however SPairs will sort the keys.
 
+# string SPrintF(string format,...)
+
+Returns a C-Formatted string. Look in the C manual to see how string formatting works.
+
 # bool Suffixed(string str,string suf)
 
 Returns 'true' if a string is suffixed with the desired suffix
+
+# string SOut(...)
+
+Returns all parameters merged into a string
 
 # table Split(string str, string separator)
 
