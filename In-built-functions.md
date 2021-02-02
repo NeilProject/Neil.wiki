@@ -1,17 +1,33 @@
 These functions are all built into Neil and can be used by default. Please note they are likely reliant on underlying APIs provided by Lua itself, and if they are not all loaded some functions can malfunction. All of them are declared as constant and can thus not be overwritten.
 
+# string Chr(int asciivalue)
 
-# delegate Each(table tab)
-
-Can be used to iterate array based tables, just like ipairs. However unlike ipairs the index numbers are not returned. Only the values.
+Returns character of the corresponding ASCII value. It actually just quicklinks to Lua's string.char
 
 # void COut(...)
 
 Outputs all parameters to the console screen.
 
+# delegate Each(table tab)
+
+Can be used to iterate array based tables, just like ipairs. However unlike ipairs the index numbers are not returned. Only the values.
+
+# (...) Expand(table/string array) 
+
+Breaks up a table and a string and returns all values.
+~~~C
+// Example
+a,b,c,d = Expand({1,2,3,4}) // a will be 1, b will be 2, c will be 3 and d will be 4
+~~~
+
+
 # string ExtractExt(string file)
 
 Returns the extension of a file
+
+# bool GlobalExists(string globname)
+
+Will return "true" if a Neil global exists. This will not check for Lua globals, only the ones declared through Neil and with case insensitivity in order.
 
 # (bool,...) Invoke(delegate func,...)
 
@@ -20,6 +36,11 @@ If func is a function it will execute this function and return true along with t
 # string Left(string str, int size)
 
 Returns the prefix of a string
+
+# table Lua
+
+A table containing all Lua globals. (Actually just links to Lua's _G table). This is just a constant variable and not a function.
+Please note that this table is likely only to exist on Neil versions translating to Lua. If you have a Neil version translating to other targets an other table or approach may exist to grant the same functionality.
 
 # string Mid(string str,int position,int size=1)
 
@@ -45,9 +66,18 @@ Replaces substrings inside a string
 
 Returns suffix of a string
 
+# void RemoveFromArray(table array,value)
+
+Removes a value from an array and reorders all indexes.
+
 # delegate RIPairs(table tab)
 
 Same as IPairs but in reversed order
+
+# int Round(int num)
+
+Returns a number rounded to an integer
+
 
 # delegate SPairs(table tab)
 
@@ -72,6 +102,11 @@ Splits a string up as a table, based on the given separator
 # string TableTypeChain(table tab)
 
 Makes a string of all types found in an array based table. This function was a bit of a cover-up for the non-existance of function overloading in Neil, but at least this way parameters can be evaluated trough a switch statement.
+
+# string TRANSLATION_TARGET
+
+Contains the name your version of Neil translates to. Normally that should be "Lua", however it's not yet been said other targets may or may not be supported in the future. (Please note, this is a standard constant and not a function)
+
 
 # string Trim(string str)
 
