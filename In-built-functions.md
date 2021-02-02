@@ -42,6 +42,11 @@ Returns the prefix of a string
 A table containing all Lua globals. (Actually just links to Lua's _G table). This is just a constant variable and not a function.
 Please note that this table is likely only to exist on Neil versions translating to Lua. If you have a Neil version translating to other targets an other table or approach may exist to grant the same functionality.
 
+# string LuaVersion()
+
+Returns a string containing the underlying Lua version.
+(If you have a Neil translating to other languages, this function should be replaced with the equivalent of the target language).
+
 # string Mid(string str,int position,int size=1)
 
 Returns a substring. Position starts with 1.
