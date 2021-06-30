@@ -1,0 +1,3 @@
+The "#pragma" directive is completely ignored by Neil, however it's been included to allow underlying engines to respond to the script to ways outside the scope of Neil. 
+
+For example, for my projects in the Apollo engine I created a builder which can make debug and release builds and in that builder "#pragma debug" would make the builder ignore the file in the release build. How "#pragma" directives are being used lies completely to the designer of the engine that uses Neil scripts. Neil itself will always ignore them, whatsoever. Basically, using them is just a bit better looking than having to resort to comments, that's basically all.
